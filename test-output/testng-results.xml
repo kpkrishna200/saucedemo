@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-27T10:14:11 IST" name="Default suite" finished-at="2025-10-27T10:14:21 IST" duration-ms="10204">
+    <groups>
+    </groups>
+    <test started-at="2025-10-27T10:14:11 IST" name="Default test" finished-at="2025-10-27T10:14:21 IST" duration-ms="10204">
+      <class name="Test.SauceTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:Test.SauceTest@229f66ed]" started-at="2025-10-27T10:14:11 IST" name="setUp" finished-at="2025-10-27T10:14:14 IST" duration-ms="3012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:Test.SauceTest@229f66ed]" started-at="2025-10-27T10:14:14 IST" name="mthd" finished-at="2025-10-27T10:14:14 IST" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="logintest()[pri:0, instance:Test.SauceTest@229f66ed]" started-at="2025-10-27T10:14:14 IST" name="logintest" finished-at="2025-10-27T10:14:16 IST" duration-ms="2364" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logintest -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:Test.SauceTest@229f66ed]" started-at="2025-10-27T10:14:16 IST" name="mthd" finished-at="2025-10-27T10:14:16 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="addProduct()[pri:1, instance:Test.SauceTest@229f66ed]" started-at="2025-10-27T10:14:16 IST" name="addProduct" finished-at="2025-10-27T10:14:17 IST" duration-ms="632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:Test.SauceTest@229f66ed]" started-at="2025-10-27T10:14:17 IST" name="mthd" finished-at="2025-10-27T10:14:17 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="infotest()[pri:2, instance:Test.SauceTest@229f66ed]" started-at="2025-10-27T10:14:17 IST" name="infotest" finished-at="2025-10-27T10:14:20 IST" duration-ms="3556" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- infotest -->
+        <test-method is-config="true" signature="mthd()[pri:0, instance:Test.SauceTest@229f66ed]" started-at="2025-10-27T10:14:20 IST" name="mthd" finished-at="2025-10-27T10:14:20 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mthd -->
+        <test-method signature="logouttest()[pri:3, instance:Test.SauceTest@229f66ed]" started-at="2025-10-27T10:14:20 IST" name="logouttest" finished-at="2025-10-27T10:14:21 IST" duration-ms="498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logouttest -->
+      </class> <!-- Test.SauceTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
